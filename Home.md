@@ -1,1 +1,2 @@
-Welcome to the RedCogs2.0 wiki!
+# Welcome to my Cogs repository !
+Be sure to check out the other navigation pages!
